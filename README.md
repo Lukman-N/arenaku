@@ -83,4 +83,4 @@ parse error). Controller-nya tetap bernama `MatchController`.
 
 ## Nama Anggota Kelompok
 
-- **Lukman Nulhakim** — NIM 10124460, Kelas IF-5. Dikerjakan mandiri (1 anggota).
+- **Lukman Nulhakim** — NIM 10124460, Kelas IF-5.
